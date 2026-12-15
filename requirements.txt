@@ -1,0 +1,4 @@
+Flask>=3.0,<4
+gunicorn>=22,<25
+databricks-sdk>=0.40,<1
+databricks-sql-connector>=4,<5

@@ -1,0 +1,7 @@
+command: ["gunicorn", "--bind", "0.0.0.0:$DATABRICKS_APP_PORT", "--workers", "1", "--threads", "4", "--timeout", "150", "app:app"]
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+health_check:
+  path: /health
+  timeout_seconds: 120
